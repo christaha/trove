@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:developers.tiktok.com)",
+      "Bash(pip show:*)",
+      "Bash(pip index:*)",
+      "Bash(pip install:*)",
+      "Bash(uv pip:*)",
+      "Bash(uv --version)",
+      "Read(//home/christa/.cargo/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//home/christa/**)",
+      "Bash(curl -s https://pypi.org/pypi/fastapi-users-db-sqlmodel/json)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[''''info''''][''''version'''']\\)\")",
+      "Bash(curl -s https://pypi.org/pypi/fastapi-users-db-sqlmodel/0.3.0/json)"
+    ]
+  }
+}
