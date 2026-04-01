@@ -13,7 +13,9 @@
       "Read(//home/christa/**)",
       "Bash(curl -s https://pypi.org/pypi/fastapi-users-db-sqlmodel/json)",
       "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d[''''info''''][''''version'''']\\)\")",
-      "Bash(curl -s https://pypi.org/pypi/fastapi-users-db-sqlmodel/0.3.0/json)"
+      "Bash(curl -s https://pypi.org/pypi/fastapi-users-db-sqlmodel/0.3.0/json)",
+      "Bash(docker info:*)",
+      "Bash(uv add:*)"
     ]
   }
 }
